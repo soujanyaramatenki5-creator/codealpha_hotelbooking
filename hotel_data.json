@@ -1,0 +1,20 @@
+[
+    {
+        "room_no": 101,
+        "category": "Standard",
+        "price": 2000,
+        "available": true
+    },
+    {
+        "room_no": 201,
+        "category": "Deluxe",
+        "price": 4000,
+        "available": true
+    },
+    {
+        "room_no": 301,
+        "category": "Suite",
+        "price": 7000,
+        "available": true
+    }
+]
